@@ -4,6 +4,7 @@
   "description": "Nous Portal provider extension for pi",
   "license": "MIT",
   "type": "module",
+  "packageManager": "pnpm@12.30.1",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/ravshansbox/pi-nous.git"
@@ -28,7 +29,7 @@
     "lint:fix": "oxlint --fix",
     "format": "oxfmt",
     "format:check": "oxfmt --check",
-    "check": "npm run typecheck && npm run lint && npm run format:check"
+    "check": "pnpm run typecheck && pnpm run lint && pnpm run format:check"
   },
   "peerDependencies": {
     "@earendil-works/pi-ai": "*",

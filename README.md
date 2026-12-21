@@ -19,8 +19,8 @@ For example, choose a Nous model in pi, sign in through the device-flow prompt, 
 ## Development
 
 ```bash
-npm install
-npm run check
+pnpm install
+pnpm run check
 ```
 
 ## Releases
